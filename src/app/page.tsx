@@ -152,6 +152,15 @@ export default function Home() {
           <BentoSub>Product videos on X</BentoSub>
         </BentoCell>
 
+        {/* Resources */}
+        <BentoCell href="/resources" className="sm:col-span-2">
+          <BentoLabel>Resources</BentoLabel>
+          <div className="mt-2 text-lg font-medium leading-snug">
+            Prompts &amp; tools from my videos
+          </div>
+          <BentoSub>Copy, adapt, and build your own version</BentoSub>
+        </BentoCell>
+
         {/* Writing */}
         <BentoCell href="/blogs">
           <BentoLabel>Writing</BentoLabel>
